@@ -1,0 +1,3 @@
+This file is for testing manual/external edits.
+Created by Claude as starter text.
+manual edit at Wed Apr 15 13:20:45 BST 2026

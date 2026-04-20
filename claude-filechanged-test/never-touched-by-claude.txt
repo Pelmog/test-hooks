@@ -1,0 +1,4 @@
+This file was created by bash, not by Claude's Write/Edit tools. Claude has never read it.
+External edit to a file Claude never touched
+Second external edit - previously unread file
+Third edit - testing re-read reset

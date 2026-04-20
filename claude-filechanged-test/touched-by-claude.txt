@@ -1,0 +1,6 @@
+Claude wrote this file. No hook is configured for it.
+External edit to a file Claude wrote
+Second external edit - touched file
+Third edit - testing re-read reset
+Claude Edit to re-arm the watch.
+Fourth edit - after Claude re-armed with Edit tool
